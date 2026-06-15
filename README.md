@@ -1,7 +1,23 @@
-# ChatMol
+# 🧬 ChatMol
+
+> **Natural-language control of PyMOL. Describe the scene, get the structure.**
+
+![PyMOL](https://img.shields.io/badge/PyMOL-3.1.0%20OSS-0B5394) ![python](https://img.shields.io/badge/python-3.x-3776AB?logo=python&logoColor=white) ![LLM](https://img.shields.io/badge/LLM-Ollama-000000) ![plugin](https://img.shields.io/badge/plugin-drop--in-467FF7) ![author](https://img.shields.io/badge/author-Marc%20C.%20Deller%2C%20D.Phil.-1C244B)
+
+<table>
+<tr>
+<td>🌐 <b>Website</b></td><td><a href="https://marcdeller.com" target="_blank" rel="noopener noreferrer">marcdeller.com</a></td>
+<td>✉️ <b>Contact</b></td><td><a href="mailto:marc@marcdeller.com">marc@marcdeller.com</a></td>
+<td>🐙 <b>GitHub</b></td><td><a href="https://github.com/bellcheddar/chatmol" target="_blank" rel="noopener noreferrer">bellcheddar/chatmol</a></td>
+</tr>
+</table>
+
+---
 
 A natural-language chat frontend for **PyMOL (open-source, 3.1.0)**, powered
 by a local **Ollama** model (default: `qwen3.6:27b`).
+
+Why it matters: PyMOL is the lingua franca of molecular visualisation, but producing a polished figure often means stacking a dozen exact commands for selections, representations, colouring, and views. ChatMol layers a local LLM directly onto PyMOL's command line so plain-English requests ("colour by chain and show the ligand as sticks") become correct PyMOL syntax instantly, while any valid PyMOL you type still runs untouched. It is useful for structural biologists, crystallographers, and cryo-EM scientists who want to move faster from raw coordinates to publication-quality scenes, lower the barrier for students learning PyMOL, and keep every byte of structural data local.
 
 Type plain English into PyMOL's normal command line:
 
@@ -359,3 +375,18 @@ recurring case, add the command/namespace to `_EXTRA_KEYWORDS` in
 - **Streaming / richer UI**: a dedicated chat panel could be added in
   `gui.py` using `pymol.Qt` for a conversational view alongside the command
   line.
+
+---
+
+## 👤 Author
+
+**Marc C. Deller, D.Phil.**  
+Structural biologist & drug discovery scientist  
+
+<table>
+<tr>
+<td>🌐</td><td><a href="https://marcdeller.com" target="_blank" rel="noopener noreferrer">marcdeller.com</a></td>
+<td>✉️</td><td><a href="mailto:marc@marcdeller.com">marc@marcdeller.com</a></td>
+<td>🐙</td><td><a href="https://github.com/bellcheddar/chatmol" target="_blank" rel="noopener noreferrer">github.com/bellcheddar/chatmol</a></td>
+</tr>
+</table>
